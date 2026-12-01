@@ -21,3 +21,4 @@ O SESI precisa de um sistema para registrar equipamentos ou locais e acompanhar 
 ## Testes:
 ![print](./Captura_de_tela_2026-12-01_104719.png)
 ![print](./Captura_de_tela_2026-12-01_104820.png)
+![print](./Captura_de_tela_2026-12-01_104719.png)
