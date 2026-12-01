@@ -19,3 +19,4 @@ O SESI precisa de um sistema para registrar equipamentos ou locais e acompanhar 
 4.Testar as rotas: Utilize ferramentas como Postman, Insomnia ou Thunder Client para validar os endpoints de usuários (/usuarios/listar, /usuarios/cadastrar, etc.) e consumo (/consumo/listar, /consumo/cadastrar).
 
 ## Testes:
+![print](./Captura_de_tela_2026-12-01_104719.png)
